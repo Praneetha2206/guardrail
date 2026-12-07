@@ -14,7 +14,13 @@ dependencies = []
 dev = [
     "pytest",
     "ruff",
-    "pip-audit"
+    "pip-audit",
+    "httpx2"
+]
+
+api = [
+    "fastapi",
+    "uvicorn[standard]"
 ]
 
 [project.scripts]
